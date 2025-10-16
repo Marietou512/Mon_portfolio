@@ -129,14 +129,16 @@ skills: Skill[] = [
       technologies: ["PHP", "MySQL", "HTML/CSS", "JavaScript", "Bootstrap"],
       image: 'assets/projets/club_nautique.png',
       link: '#',
-        github: 'https://github.com/Marietou512/site-annuaire'
+        github: 'https://github.com/Marietou512/club_nautique'
     },
      {
       title: 'Pizz\'App - Application de commande de pizzas',
       description: 'Application Java de Simulation de commande de pizzas.',
       technologies: ["Java", "JavaFX", "Maven", "Mosquitto"],
       image: 'assets/projets/pizza_app.png',
-      link: '#'
+      link: '#',
+       github: 'https://gitlab.univ-lorraine.fr/cisse99u/pizzeria-gtack'
+
     },
     {
       title: 'Visionneuse Web de données de santé',
@@ -149,15 +151,16 @@ skills: Skill[] = [
       title: 'Système de gestion d\'une Bibliothèque',
       description: 'Solution complète en PHP pour la gestion des livres, emprunts et utilisateurs d\'une bibliothèque municipale.',
       technologies:  ["PHP", "MySQL", "Bootstrap", "jQuery", "HTML/CSS"],
-      image:'',
+      image:'assets/projets/biblio2.png',
       link: '#'
     },
      {
       title: 'Tri-ACT - Application de gestion de tri d\'actualité',
       description: 'Application web en Flask pour la gestion et le tri d\'actualités avec interface utilisateur intuitive.',
       technologies: ["Flask", "CSS", "JavaScript", "HTML", "Bootstrap", "MongoDB (NoSQL)"],
-      image: '',
-      link: '#'
+      image: 'assets/projets/Tri-Act1.png',
+      link: '#',
+       github: 'https://gitlab.univ-lorraine.fr/cisse99u/structurationdocument/-/tree/main/tri-act_abct?ref_type=heads'
     },
     {
       title: 'SweetTravel - Projet Universitaire',
