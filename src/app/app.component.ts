@@ -119,10 +119,35 @@ skills: Skill[] = [
       'Déploiement avec Docker'
     ],
     technologies: ['Spring Boot', 'Spring Security', 'Spring Data JPA', 'Docker', 'JWT']
-  }
+  },
+  {
+  poste: 'Formation Angular',
+  entreprise: 'Udemy',
+  lieu: 'En ligne',
+  periode: 'Septembre 2025 - Novembre 2025',
+  missions: [
+    'Création d\'applications web dynamiques avec Angular',
+    'Utilisation des composants, directives et pipes personnalisés',
+    'Gestion du routage et de la navigation entre les vues',
+    'Communication avec des API REST via HttpClient',
+    'Implémentation de formulaires réactifs et validation des données',
+    'Déploiement et optimisation d\'applications Angular'
+  ],
+  technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'REST API']
+}
+
 ];
 
   projects: Project[] = [
+    {
+  title: 'TaskManager - Gestionnaire de tâches',
+  description: 'Application web permettant de gérer, organiser et suivre des tâches. Développée avec Angular pour le front-end et Spring Boot (Java) pour le back-end.',
+  technologies: ['Angular', 'TypeScript', 'Spring Boot', 'Java', 'Spring Data JPA', 'REST API', 'H2-database', 'Bootstrap'],
+  image: 'assets/projets/taskmanager.png',
+  link: '#',
+  github: 'https://github.com/Marietou512/TaskmanagerFullstack'
+},
+
     {
       title: 'Système de gestion d\'un Club nautique',
       description: 'Application complète développée en PHP pour la gestion des membres, embarcations et réservations d\'un club nautique.',
