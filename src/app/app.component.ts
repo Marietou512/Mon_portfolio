@@ -62,13 +62,14 @@ skills: Skill[] = [
   { name: 'Google analytics', category: 'Outils & Base de données' },
   { name: 'Tranformer', category: 'Outils & Base de données' },
   { name: 'PowerPlay', category: 'Outils & Base de données' },
+  { name: 'Broker mosquitto', category: 'Outils & Base de données' },
   { name: 'FTP|FileZila', category: 'Outils & Base de données' }
 ];
 
   formations = [
     {
       titre: 'Master 2 MIAGE option ACSI',
-      periode: 'Septembre 2025 - Septembre éà26',
+      periode: 'Septembre 2025 - Septembre 2026',
       ecole: 'Institut des sciences du Digital Management et Cognition (IDMC)',
       lieu: 'Nancy',
       description: 'Audit et Conception de Systèmes d\'Information'
