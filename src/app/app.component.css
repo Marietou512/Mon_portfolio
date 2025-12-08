@@ -4,7 +4,7 @@
   padding: 0 20px;
 }
 
-/* Navigation */
+
 .nav {
   position: fixed;
   top: 0;
@@ -45,8 +45,7 @@
   color: #ff69b4;
 }
 
-/* Hero Section */
-/* Hero Section */
+
 .hero {
   min-height: 100vh;
   display: flex;
@@ -113,7 +112,6 @@
   border: 2px solid #ff8fa3;
 }
 
-/* Section Styles */
 section {
   padding: 5rem 0;
 }
@@ -124,7 +122,7 @@ section {
   margin-bottom: 3rem;
   color: #ff69b4;
 }
-/* About section amélioré */
+
 .about-content {
   max-width: 1000px;
   margin: 0 auto;
@@ -175,7 +173,7 @@ section {
   font-weight: 500;
 }
 
-/* Section Formations */
+
 .formations {
   background: rgba(254, 245, 231, 0.5);
 }
@@ -274,7 +272,6 @@ section {
   line-height: 1.6;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .about-content {
     flex-direction: column;
@@ -308,7 +305,6 @@ section {
   }
 }
 
-/* Responsive pour la photo */
 @media (max-width: 768px) {
   .about-content {
     flex-direction: column;
@@ -326,7 +322,6 @@ section {
   color: #555;
 }
 
-/* Skills Section */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -461,7 +456,6 @@ section {
   color: #ff1493;
 }
 
-/* Contact Section */
 .contact-content {
   max-width: 600px;
   margin: 0 auto;
@@ -503,8 +497,7 @@ section {
   font-size: 1.5rem;
 }
 
-/* Footer */
-/* Footer */
+
 .footer {
   background: linear-gradient(135deg, #f9dbe0 0%, #fac2cb 100%);
   color: white;
@@ -512,7 +505,6 @@ section {
   padding: 2rem 0;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .nav-links {
     gap: 1rem;
@@ -541,7 +533,8 @@ section {
   color: #ff1493;
   transform: scale(1.2) rotate(10deg);
 }
-/* Expériences Section */
+
+
 .experiences {
   background: rgba(255, 245, 247, 0.5);
 }
@@ -655,7 +648,7 @@ section {
   color: white;
   transform: translateY(-2px);
 }
-/* Contact Section Amélioré */
+
 .contact-content {
   max-width: 900px;
   margin: 0 auto;
@@ -728,7 +721,7 @@ section {
   font-weight: 600;
 }
 
-/* Couleurs spécifiques pour chaque type */
+
 .email-item .icon {
   background: linear-gradient(135deg, #ff8fa3 0%, #ff69b4 100%);
   color: white;
@@ -763,7 +756,7 @@ section {
   transform: scale(1.1) rotate(5deg);
 }
 
-/* Section réseaux sociaux */
+
 .social-links {
   display: flex;
   justify-content: center;
@@ -801,7 +794,7 @@ section {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
   .contact-info {
     grid-template-columns: 1fr;
@@ -818,7 +811,6 @@ section {
   }
 }
 
-/* Animation décalée pour les cartes */
 .experience-card:nth-child(1) {
   animation-delay: 0.1s;
 }
@@ -831,7 +823,6 @@ section {
   animation-delay: 0.3s;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .experience-header {
     flex-direction: column;

@@ -49,6 +49,8 @@ skills: Skill[] = [
   { name: 'Hibernate', category: 'Backend' },
   { name: 'PHP', category: 'Backend' },
   { name: 'Python', category: 'Backend' },
+   { name: 'Flask', category: 'Backend' },
+  
   
   // Outils
   { name: 'PostgreSQL', category: 'Outils & Base de données' },
@@ -57,37 +59,40 @@ skills: Skill[] = [
   { name: 'Git', category: 'Outils & Base de données' },
   { name: 'Power BI', category: 'Outils & Base de données' },
   { name: 'UML', category: 'Outils & Base de données' },
+  { name: 'Google analytics', category: 'Outils & Base de données' },
+  { name: 'Tranformer', category: 'Outils & Base de données' },
+  { name: 'PowerPlay', category: 'Outils & Base de données' },
   { name: 'FTP|FileZila', category: 'Outils & Base de données' }
 ];
 
   formations = [
     {
       titre: 'Master 2 MIAGE option ACSI',
-      periode: 'Depuis septembre 2024',
+      periode: 'Septembre 2025 - Septembre éà26',
       ecole: 'Institut des sciences du Digital Management et Cognition (IDMC)',
       lieu: 'Nancy',
       description: 'Audit et Conception de Systèmes d\'Information'
     },
     {
       titre: 'Master 1 MIAGE',
-      periode: 'Septembre 2023 - Juin 2024',
+      periode: 'Septembre 2024 - Juin 2025',
       ecole: 'Institut des sciences du Digital Management et Cognition (IDMC)',
       lieu: 'Nancy',
       description: 'Méthode Informatique Appliquée à la Gestion des Entreprises'
     },
     {
-      titre: 'Licence 3 MIASHS parcours MIAGE',
-      periode: 'Septembre 2022 - Juin 2023',
+      titre: 'Licence MIASHS parcours MIAGE',
+      periode: 'Septembre 2022 - Juin 2024',
       ecole: 'Institut des sciences du Digital Management et Cognition (IDMC)',
       lieu: 'Nancy',
       description: 'Mathématique et Informatique Appliquée aux Sciences Humaines et Sociales'
     },
     {
-      titre: 'DUT Analyste Programmation',
-      periode: '2021 - 2022',
+      titre: 'DUT AP parcours Génie logiciel',
+      periode: 'Janvier 2020 - Juin 2022',
       ecole: 'TechnoLab ISTA',
       lieu: 'Bamako',
-      description: 'Formation en développement et programmation'
+      description: 'Analyste programmation'
     }
   ];
   experiences: Experience[] = [
@@ -109,7 +114,7 @@ skills: Skill[] = [
     poste: 'Formation Spring Boot',
     entreprise: 'Udemy',
     lieu: 'En ligne',
-    periode: 'Décembre 2024 - Mars 2025',
+    periode: 'Décembre 2024 - Février 2025',
     missions: [
       'Développement d\'applications Java avec Spring Boot',
       'Gestion des API REST avec Spring Web',
@@ -145,7 +150,7 @@ skills: Skill[] = [
   technologies: ['Angular', 'TypeScript', 'Spring Boot', 'Java', 'Spring Data JPA', 'REST API', 'H2-database', 'Bootstrap'],
   image: 'assets/projets/taskmanager.png',
   link: '#',
-  github: 'https://github.com/Marietou512/TaskmanagerFullstack'
+  github: 'https://gitlab.univ-lorraine.fr/cisse99u/si_cisse_soulaimana_togo'
 },
 
     {
