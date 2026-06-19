@@ -63,7 +63,9 @@ skills: Skill[] = [
   { name: 'Tranformer', category: 'Outils & Base de données' },
   { name: 'PowerPlay', category: 'Outils & Base de données' },
   { name: 'Broker mosquitto', category: 'Outils & Base de données' },
-  { name: 'FTP|FileZila', category: 'Outils & Base de données' }
+  { name: 'FTP|FileZila', category: 'Outils & Base de données' },
+  { name: 'Azure', category: 'Outils & Base de données' },
+  { name: 'Spark', category: 'Outils & Base de données' }
 ];
 
   formations = [
@@ -97,6 +99,24 @@ skills: Skill[] = [
     }
   ];
   experiences: Experience[] = [
+     {
+    poste: 'Stage - Développement & Data Engineering',
+    entreprise: 'CROUS de Lorraine',
+    lieu: 'Nancy',
+    periode: 'Fécrier 2026 - Juillet 2026',  
+    missions: [
+    'Conception et développement d\'une Data Lakehouse complète (architecture Medallion)',
+    'Ingestion de données depuis MariaDB H3 avec Apache Spark',
+    'Création de transformations Silver et Gold avec tables de dimensions et faits',
+    'Développement de 35+ vues SQL pour les domaines métier',
+    'Design et implémentation de dashboards Power BI avec DirectQuery',
+    'Gestion de l\'infrastructure avec Docker Compose et MinIO (stockage objet)',
+    'Développement d\'une application web Node.js/Express pour le registre des actions',
+    'Implémentation de workflows Power Automate pour approbations multi-étapes',
+    'Mise en place de pipelines d\'automatisation et orchestration de données'
+    ],
+    technologies: ['Apache Spark', 'Python', 'PostgreSQL', 'MinIO', 'Power BI', 'Docker', 'Power Automate', 'SharePoint']
+  },
   {
     poste: 'Stage - Développement Web',
     entreprise: '57informatique',
